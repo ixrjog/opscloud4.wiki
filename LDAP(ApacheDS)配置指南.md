@@ -30,3 +30,6 @@ Attributes : 勾选All Attributes
 ```
 远程同步不会同步cn=Administrators,ou=groups,ou=system,建议手动导出，导入配置
 
+
+### Jenkins接入ApacheDS配置
+* 安装Jenkins插件“LDAP Plugin”
