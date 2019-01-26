@@ -33,3 +33,28 @@ Attributes : 勾选All Attributes
 
 ### Jenkins接入ApacheDS配置
 * 安装Jenkins插件“LDAP Plugin”
+* 在ApacheDS服务器上创建2个组
+  ou=jenkins-admin,ou=groups,ou=system (管理组)
+  ou=jenkins-users,ou=groups,ou=system (普通用户)
+* Jenkins-系统管理-全局安全配置
+```
+Security Realm : 选择"LDAP"
+   Server : {{配置ldap服务器url: ldap://ldap.example.com:10389}}
+   root DN : ou=system
+   User search base : ou=users
+   User search filter : cn={0}
+   Group search base : ou=groups
+   Group search filter : (&(cn={0})(objectclass=groupOfUniqueNames))
+   Group membership : 选择“Search for LDAP groups containing user”
+   Manager DN : {{管理账户参考:cn=admin-jenkins,ou=users,ou=system}}
+   Manager Password : {{管理账户密码}}
+   Display Name LDAP attribute : displayname
+   Email Address LDAP attribute : mail
+
+Authorization : 选择"安全矩阵"
+   "Add user or group.."按钮添加jenkins-admin，jenkins-users(这2个组提前用opscloud建好)
+   勾选组对应的权限，jenkins-admin可勾选全部
+```
+
+
+```
