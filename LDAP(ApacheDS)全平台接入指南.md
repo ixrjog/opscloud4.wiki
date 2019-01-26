@@ -33,9 +33,10 @@ Attributes : 勾选All Attributes
 
 ### Jenkins接入ApacheDS配置
 * 安装Jenkins插件“LDAP Plugin”
-* 在ApacheDS服务器上创建2个组
-  ou=jenkins-admin,ou=groups,ou=system (管理组)
-  ou=jenkins-users,ou=groups,ou=system (普通用户)
+* 在ApacheDS服务器上创建2个组(可通过opscloud创建)
+  cn=jenkins-admin,ou=groups,ou=system (管理组)
+  cn=jenkins-users,ou=groups,ou=system (普通用户)
+* 在opscloud中创建用户admin-jenkins,并加入Administrators组（cn=admin-jenkins,ou=users,ou=system）
 * Jenkins-系统管理-全局安全配置
 ```
 Security Realm : 选择"LDAP"
@@ -56,5 +57,27 @@ Authorization : 选择"安全矩阵"
    勾选组对应的权限，jenkins-admin可勾选全部
 ```
 
+### Sonar接入ApacheDS配置
+* 在ApacheDS服务器上创建2个组(可通过opscloud创建)
+  cn=sonar-administrators,ou=groups,ou=system (管理员组，此名称不要修改可直接和sonar用户组绑定)
+  cn=sonar-users,ou=groups,ou=system (普通用户组，此名称不要修改可直接和sonar用户组绑定)
+* 在opscloud中创建用户admin-sonar,并加入Administrators组（cn=sonar-admin,ou=users,ou=system）
+* 修改sonar配置文件 conf/sonar.properties
+```
+# LDAP configuration
+# General Configuration
+sonar.security.realm=LDAP
+ldap.url=ldap://ldap.example.com:10389
+ldap.bindDn=cn=admin-sonar,ou=users,ou=system
+ldap.bindPassword={{此处填入管理账户密码}}
 
+# User Configuration
+ldap.user.baseDn=ou=users,ou=system
+ldap.user.request=(&(objectClass=inetOrgPerson)(cn={login}))
+ldap.user.realNameAttribute=displayName
+ldap.user.emailAttribute=mail
+
+# Group Configuration
+ldap.group.baseDn=ou=groups,ou=system
+ldap.group.request=(&(objectClass=groupOfUniqueNames)(uniqueMember={dn}))
 ```
