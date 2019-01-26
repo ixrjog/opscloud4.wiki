@@ -75,3 +75,5 @@ LDAP settings
    Test authentication : {{填写用户名密码可测试认证}}
 ```
 * Zabbix配置认证后还需要添加用户，才可登录（opscloud会自动推送用户到Zabbix服务器，并绑定相关的权限）
+
+
