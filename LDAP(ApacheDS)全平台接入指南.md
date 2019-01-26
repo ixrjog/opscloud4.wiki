@@ -59,7 +59,7 @@ Authorization : 选择"安全矩阵"
 
 ### Zabbix接入ApacheDS配置
 * 在opscloud中创建用户admin-zabbix,并加入Administrators组（cn=admin-zabbix,ou=users,ou=system）
-* Administration-Authentication
+* 配置Zabbix认证:Administration-Authentication
 ```
 Authentication
    Default authentication : 选择"LDAP"
