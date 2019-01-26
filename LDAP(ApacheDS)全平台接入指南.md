@@ -34,8 +34,8 @@ Attributes : 勾选All Attributes
 ### Jenkins接入ApacheDS配置
 * 安装Jenkins插件“LDAP Plugin”
 * 在ApacheDS服务器上创建2个组(可通过opscloud创建)
-  cn=jenkins-admin,ou=groups,ou=system (管理组)
-  cn=jenkins-users,ou=groups,ou=system (普通用户)
+  - cn=jenkins-admin,ou=groups,ou=system (管理组)
+  - cn=jenkins-users,ou=groups,ou=system (普通用户)
 * 在opscloud中创建用户admin-jenkins,并加入Administrators组（cn=admin-jenkins,ou=users,ou=system）
 * Jenkins-系统管理-全局安全配置
 ```
