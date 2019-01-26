@@ -57,27 +57,21 @@ Authorization : 选择"安全矩阵"
    勾选组对应的权限，jenkins-admin可勾选全部
 ```
 
-### Sonar接入ApacheDS配置
-* 在ApacheDS服务器上创建2个组(可通过opscloud创建)
-  - cn=sonar-administrators,ou=groups,ou=system (管理员组，此名称不要修改可直接和sonar用户组绑定)
-  - cn=sonar-users,ou=groups,ou=system (普通用户组，此名称不要修改可直接和sonar用户组绑定)
-* 在opscloud中创建用户admin-sonar,并加入Administrators组（cn=sonar-admin,ou=users,ou=system）
-* 修改sonar配置文件 conf/sonar.properties
+### Zabbix接入ApacheDS配置
+* 在opscloud中创建用户admin-zabbix,并加入Administrators组（cn=admin-zabbix,ou=users,ou=system）
+* Administration-Authentication
 ```
-# LDAP configuration
-# General Configuration
-sonar.security.realm=LDAP
-ldap.url=ldap://ldap.example.com:10389
-ldap.bindDn=cn=admin-sonar,ou=users,ou=system
-ldap.bindPassword={{此处填入管理账户密码}}
-
-# User Configuration
-ldap.user.baseDn=ou=users,ou=system
-ldap.user.request=(&(objectClass=inetOrgPerson)(cn={login}))
-ldap.user.realNameAttribute=displayName
-ldap.user.emailAttribute=mail
-
-# Group Configuration
-ldap.group.baseDn=ou=groups,ou=system
-ldap.group.request=(&(objectClass=groupOfUniqueNames)(uniqueMember={dn}))
+Authentication
+   Default authentication : 选择"LDAP"
+LDAP settings
+   Enable LDAP authentication : 勾选
+   LDAP host : {{配置ldap服务器url:ldap://ldap.example.com}}
+   Port: 10389
+   Base DN : ou=users,ou=system
+   Search attribute : cn
+   Bind DN : cn=admin-zabbix,ou=users,ou=system
+   Case sensitive login : 勾选
+   Bind password : {{配置管理账户密码}}
+   Test authentication : {{填写用户名密码可测试认证}}
 ```
+* Zabbix配置认证后还需要添加用户，才可登录（opscloud会自动推送用户到Zabbix服务器，并绑定相关的权限）
