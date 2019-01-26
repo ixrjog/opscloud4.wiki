@@ -59,8 +59,8 @@ Authorization : 选择"安全矩阵"
 
 ### Sonar接入ApacheDS配置
 * 在ApacheDS服务器上创建2个组(可通过opscloud创建)
-  cn=sonar-administrators,ou=groups,ou=system (管理员组，此名称不要修改可直接和sonar用户组绑定)
-  cn=sonar-users,ou=groups,ou=system (普通用户组，此名称不要修改可直接和sonar用户组绑定)
+  - cn=sonar-administrators,ou=groups,ou=system (管理员组，此名称不要修改可直接和sonar用户组绑定)
+  - cn=sonar-users,ou=groups,ou=system (普通用户组，此名称不要修改可直接和sonar用户组绑定)
 * 在opscloud中创建用户admin-sonar,并加入Administrators组（cn=sonar-admin,ou=users,ou=system）
 * 修改sonar配置文件 conf/sonar.properties
 ```
