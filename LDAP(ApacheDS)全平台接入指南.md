@@ -87,6 +87,12 @@ Ldap用户组配置
 ![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-ldap-group.png)
 角色配置（映射到Ldap同名用户组）
 ![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-roles.png)
+nexus-admin角色（管理员）配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-roles-nexus-admin.png)
+nexus-developer角色（部署权限）配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-roles-nexus-developer.png)
+nexus-users角色配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-roles-nexus-users.png)
 
 
 
