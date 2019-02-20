@@ -80,6 +80,15 @@ LDAP settings
 ```
 * Zabbix配置认证后还需要添加用户，才可登录（opscloud会自动推送用户到Zabbix服务器，并绑定相关的权限）
 
+### Nexus LDAP配置说明
+Ldap主配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-ldap.png)
+Ldap用户组配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-ldap-group.png)
+角色配置（映射到Ldap同名用户组）
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Nexus/nexus-roles.png)
+
+
 
 
 
