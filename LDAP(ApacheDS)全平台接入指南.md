@@ -15,6 +15,13 @@ rmp -ivh jdk-8u51-linux-x64.rpm
 * 默认的管理组 cn=Administrators,ou=groups,ou=system
   给外部平台（zabbix,sonar,jenkins..）的ldap账户建议绑定到cn=Administrators,ou=groups,ou=system
 
+### ApacheDS备份
+```
+# Centos安装ldapsearch
+# yum install -y openldap-clients 
+ldapsearch -D "uid=admin,ou=system" -w 密码 -p 10389 -h localhost -b "ou=system" -s sub "(ObjectClass=*)" * + > backup.ldif
+```
+
 ### ApacheDS远程复制
 * 官网下载客户端ApacheDirectoryStudio
 * 配置链接到ldapServer,右键菜单打开OpenConfiguration，Replication配置页，点Add按钮
