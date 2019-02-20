@@ -38,6 +38,8 @@ Attributes : 勾选All Attributes
   - cn=jenkins-users,ou=groups,ou=system (普通用户)
 * 在opscloud中创建用户admin-jenkins,并加入Administrators组（cn=admin-jenkins,ou=users,ou=system）
 * Jenkins-系统管理-全局安全配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jenkins/jenkins-1.png)
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jenkins/jenkins-2.png)
 ```
 Security Realm : 选择"LDAP"
    Server : {{配置ldap服务器url: ldap://ldap.example.com:10389}}
@@ -78,9 +80,7 @@ LDAP settings
 ```
 * Zabbix配置认证后还需要添加用户，才可登录（opscloud会自动推送用户到Zabbix服务器，并绑定相关的权限）
 
-### Jenkins接入ApacheDS配置
-![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jenkins/jenkins-1.png)
-![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jenkins/jenkins-2.png)
+
 
 
 
