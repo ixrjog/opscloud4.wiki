@@ -78,4 +78,9 @@ LDAP settings
 ```
 * Zabbix配置认证后还需要添加用户，才可登录（opscloud会自动推送用户到Zabbix服务器，并绑定相关的权限）
 
+### Jenkins接入ApacheDS配置
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jenkins/jenkins-1.png)
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jenkins/jenkins-2.png)
+
+
 
