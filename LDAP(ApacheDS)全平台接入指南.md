@@ -96,6 +96,27 @@ nexus-users角色配置
 
 
 
+### Sonar LDAP配置说明
+```
+# LDAP configuration
+# General Configuration
+sonar.security.realm=LDAP
+ldap.url=ldap://ldap.example.com:10389
+ldap.bindDn=cn=admin-sonar,ou=users,ou=system
+ldap.bindPassword=LDAP管理员密码
+
+# User Configuration
+ldap.user.baseDn=ou=users,ou=system
+ldap.user.request=(&(objectClass=inetOrgPerson)(cn={login}))
+ldap.user.realNameAttribute=displayName
+ldap.user.emailAttribute=mail
+```
+
+# Group Configuration
+ldap.group.baseDn=ou=groups,ou=system
+ldap.group.request=(&(objectClass=groupOfUniqueNames)(uniqueMember={dn}))
+```
+
 
 
 
