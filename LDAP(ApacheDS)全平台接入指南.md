@@ -15,9 +15,10 @@ rmp -ivh jdk-8u51-linux-x64.rpm
 * 默认的管理组 cn=Administrators,ou=groups,ou=system
   给外部平台（zabbix,sonar,jenkins..）的ldap账户建议绑定到cn=Administrators,ou=groups,ou=system
 
-### ApacheDS远程同步
+### ApacheDS远程复制
 * 官网下载客户端ApacheDirectoryStudio
 * 配置链接到ldapServer,右键菜单打开OpenConfiguration，Replication配置页，点Add按钮
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/apacheDS-replication.png)
 ```
 Replication Mode : Refresh And Persist
 Remote Host : {{填入远程LDAP服务器IP}}
