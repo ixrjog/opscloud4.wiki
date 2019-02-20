@@ -61,6 +61,7 @@ Authorization : 选择"安全矩阵"
 * 在opscloud中创建用户admin-zabbix,并加入Administrators组（cn=admin-zabbix,ou=users,ou=system）
 * 配置Zabbix认证:Administration-Authentication
 ![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Zabbix/zabbix-ldap.png)
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Zabbix/zabbix-user.png)
 ```
 Authentication
    Default authentication : 选择"LDAP"
