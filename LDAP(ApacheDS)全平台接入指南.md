@@ -118,7 +118,6 @@ ldap.user.baseDn=ou=users,ou=system
 ldap.user.request=(&(objectClass=inetOrgPerson)(cn={login}))
 ldap.user.realNameAttribute=displayName
 ldap.user.emailAttribute=mail
-```
 
 # Group Configuration
 ldap.group.baseDn=ou=groups,ou=system
