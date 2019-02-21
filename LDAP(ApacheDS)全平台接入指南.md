@@ -124,6 +124,9 @@ ldap.group.baseDn=ou=groups,ou=system
 ldap.group.request=(&(objectClass=groupOfUniqueNames)(uniqueMember={dn}))
 ```
 
+### Jumpserver LDAP配置说明
+![](https://github.com/ixrjog/opsDoc/blob/master/ApacheDS/Jumpserver/Jumpserver-ldap.png)
+
 
 
 
