@@ -14,6 +14,15 @@ rmp -ivh jdk-8u51-linux-x64.rpm
 * 默认安装数据目录 /var/lib/apacheds-2.0.0.AM25 (注意版本号)
 * 默认的管理组 cn=Administrators,ou=groups,ou=system
   给外部平台（zabbix,sonar,jenkins..）的ldap账户建议绑定到cn=Administrators,ou=groups,ou=system
+* 默认管理员 uid=admin,ou=system;密码secret
+
+### ApacheDS常见问题
+* LDAP在使用过程中修改管理员密码可能导致数据库损坏
+  1. 建议修改前先做备份
+  2. 关闭使用LDAP的应用
+  3. 停止正在远程复制的LDAP从服务器
+  4. 修改admin密码
+
 
 ### ApacheDS备份
 ```
