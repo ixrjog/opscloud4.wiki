@@ -17,9 +17,11 @@
 
 #### 订阅关系图片示例
 * 正确订阅关系图片示例
+
 在下图中，多个 Group ID 订阅了多个 Topic，并且每个 Group ID 里的多个消费者实例的订阅关系保持了一致。
 ![](http://docs-aliyun.cn-hangzhou.oss.aliyun-inc.com/assets/pic/43523/cn_zh/1547609852730/subscritpion%202.png)
 * 错误订阅关系图片示例
+
 在下图中，单个 Group ID 订阅了多个 Topic，但是该 Group ID 里的多个消费者实例的订阅关系并没有保持一致。
 ![](http://docs-aliyun.cn-hangzhou.oss.aliyun-inc.com/assets/pic/43523/cn_zh/1547609875554/subscription%201.png)
 [详见阿里云文档](https://help.aliyun.com/document_detail/43523.html?spm=a2c4g.11186623.2.16.664668af59DNnG)
