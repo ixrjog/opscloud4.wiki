@@ -9,4 +9,4 @@
 
 1. 订阅的 Topic 必须一致；
 2. 订阅的 Topic 中的 Tag 必须一致。
-详见 https://help.aliyun.com/document_detail/43523.html?spm=a2c4g.11186623.2.16.664668af59DNnG
+详见 [!https://help.aliyun.com/document_detail/43523.html?spm=a2c4g.11186623.2.16.664668af59DNnG]
