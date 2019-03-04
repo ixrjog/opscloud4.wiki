@@ -15,4 +15,5 @@
 1. 订阅的 Topic 必须一致；
 2. 订阅的 Topic 中的 Tag 必须一致。
 
+![](http://docs-aliyun.cn-hangzhou.oss.aliyun-inc.com/assets/pic/43523/cn_zh/1547609852730/subscritpion%202.png)
 [详见阿里云文档](https://help.aliyun.com/document_detail/43523.html?spm=a2c4g.11186623.2.16.664668af59DNnG)
