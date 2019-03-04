@@ -7,7 +7,6 @@
 
 由于消息队列 RocketMQ 的订阅关系主要由 Topic+Tag 共同组成，因此，保持订阅关系一致意味着同一个消费者 Group ID 下所有的实例需在以下两方面均保持一致：
 
-订阅的 Topic 必须一致；
-
-订阅的 Topic 中的 Tag 必须一致。
+1. 订阅的 Topic 必须一致；
+2. 订阅的 Topic 中的 Tag 必须一致。
 详见 https://help.aliyun.com/document_detail/43523.html?spm=a2c4g.11186623.2.16.664668af59DNnG
