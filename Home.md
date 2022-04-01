@@ -20,15 +20,6 @@ Welcome to the opsCloud wiki!
     + 展示服务器环境，标签，授权账户
     + 支持Kubernetes容器登录或直接查看容器日志
     + 以事件驱动技术
-    + 部署架构
-
-```mermaid
-flowchart LR
-    A[User] -->|SSH:22| B{SLB}
-    B-->|TCP:2222| C[Opscloud Server] 
-    B-->|TCP:2222| D[Opscloud Server] 
-```
-
 + 服务器批量任务
   + Ansible Playbook
   + 单服务器多线程实现，任务日志更加清晰
