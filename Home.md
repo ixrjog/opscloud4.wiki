@@ -1,6 +1,6 @@
 Welcome to the opsCloud wiki!
 
-#### 主要功能
+#### opscloud
 + 动态数据源
   + Zabbix、Nacos、LDAP、Jenkins、Guacamole、Ansible、Nexus、Gitlab、Sonar、Dingtalk、TencentExmail
   + `Kubernetes`
@@ -19,7 +19,7 @@ Welcome to the opsCloud wiki!
     + 简化用户登录，自动关联用户Gitlab账户中配置的公钥
     + 展示服务器环境，标签，授权账户
     + 支持Kubernetes容器登录或直接查看容器日志
-    + 以事件驱动技术
+    + 事件驱动技术
 + 服务器批量任务
   + Ansible Playbook
   + 单服务器多线程实现，任务日志更加清晰
